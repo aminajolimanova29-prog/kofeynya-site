@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- saved from url=(0074)file:///C:/Users/Acer/Documents/Codex/2026-11-27/ghb/outputs/kofeynya.html -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11152d">
+  <title>Синяя Лиса — кофейня</title>
+  <style>
+    :root {
+      --night: #11152d;
+      --blue: #202b57;
+      --violet: #533878;
+      --orange: #ff9b54;
+      --green: #a7c989;
+      --cream: #f7f0e7;
+      --muted: #c5bfd2;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--cream);
+      background: var(--night);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
+    header { position: absolute; inset: 0 0 auto; z-index: 2; }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 25px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .02em; }
+    .brand-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 13px; color: var(--night); background: var(--orange); font-size: 20px; }
+    .links { display: flex; gap: 30px; color: #e6dfeb; font-size: 14px; }
+    .links a:hover { color: var(--orange); }
+    .nav-cta, .button { display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 999px; padding: 13px 20px; color: var(--night); background: var(--orange); font-weight: 750; cursor: pointer; transition: transform .2s, filter .2s; }
+    .nav-cta:hover, .button:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .hero {
+      min-height: 690px; display: grid; align-items: center; overflow: hidden; position: relative;
+      background: radial-gradient(ellipse at 78% 45%, #533878 0, transparent 35%), linear-gradient(120deg, #11152d 15%, #202b57 72%, #252044 100%);
+    }
+    .hero::before { content: ""; position: absolute; width: 520px; height: 520px; border: 1px solid #ffffff18; border-radius: 50%; right: -120px; top: 110px; box-shadow: 0 0 0 45px #ffffff08, 0 0 0 90px #ffffff05; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 35px; padding-top: 95px; position: relative; }
+    .eyebrow { color: var(--green); text-transform: uppercase; letter-spacing: .18em; font-size: 12px; font-weight: 800; }
+    h1 { font-family: Georgia, serif; font-size: clamp(48px, 7vw, 82px); line-height: .98; letter-spacing: -.045em; margin: 18px 0; max-width: 620px; }
+    h1 em { color: var(--orange); font-style: normal; }
+    .lead { max-width: 470px; color: var(--muted); font-size: 17px; line-height: 1.7; }
+    .hero-actions { display: flex; gap: 14px; align-items: center; margin-top: 28px; }
+    .button.secondary { color: var(--cream); background: transparent; border: 1px solid #ffffff4a; }
+    .coffee-art { min-height: 420px; display: grid; place-items: center; position: relative; }
+    .sun { position: absolute; width: 300px; height: 300px; border-radius: 50%; background: linear-gradient(145deg, #ffbd77, #dc6f56); box-shadow: 0 0 100px #ff9b5440; }
+    .cup { width: 230px; height: 190px; position: relative; z-index: 1; margin-top: 75px; border-radius: 15px 15px 75px 75px; background: linear-gradient(105deg, #f7f0e7, #d9c5ae); box-shadow: 18px 28px 35px #080a1c80; }
+    .cup::before { content: ""; position: absolute; height: 28px; left: -8px; right: -8px; top: -13px; border-radius: 50%; background: #fff8ed; border: 7px solid #d9c5ae; }
+    .cup::after { content: ""; position: absolute; width: 70px; height: 75px; right: -46px; top: 34px; border: 15px solid #dfcbb5; border-left: 0; border-radius: 0 50% 50% 0; }
+    .cup-logo { position: absolute; inset: 50px 0 auto; text-align: center; color: #202b57; font-family: Georgia, serif; font-size: 27px; font-weight: bold; }
+    .bean { position: absolute; z-index: 1; color: #202b57; font-size: 35px; transform: rotate(-25deg); }
+    .bean.one { top: 60px; left: 40px; } .bean.two { right: 5px; bottom: 50px; color: var(--green); transform: rotate(28deg); }
+    section { padding: 88px 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 34px; }
+    h2 { font: 700 clamp(34px, 4vw, 48px)/1.05 Georgia, serif; letter-spacing: -.03em; margin: 10px 0 0; }
+    .section-note { color: var(--muted); max-width: 350px; line-height: 1.6; margin: 0; }
+    .menu { background: #171b38; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { padding: 23px; border: 1px solid #ffffff12; border-radius: 20px; background: linear-gradient(145deg, #222849, #1a1c38); }
+    .drink-icon { height: 125px; border-radius: 14px; display: grid; place-items: center; font-size: 55px; background: radial-gradient(circle at 50% 40%, #ffffff18, transparent 65%), #29335d; }
+    .card h3 { margin: 19px 0 7px; font: 700 23px Georgia, serif; }
+    .card p { color: var(--muted); line-height: 1.55; min-height: 48px; margin: 0; font-size: 14px; }
+    .price { color: var(--green); font-weight: 800; margin-top: 17px; }
+    .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 65px; align-items: center; }
+    .about-art { min-height: 320px; border-radius: 25px; display: grid; place-items: center; font-size: 100px; background: radial-gradient(circle at 50% 45%, #66518b, #24264d 65%); }
+    .about-copy p { color: var(--muted); line-height: 1.8; }
+    .features { display: flex; gap: 28px; margin-top: 25px; flex-wrap: wrap; }
+    .feature strong { display: block; color: var(--orange); font: 700 25px Georgia, serif; }
+    .feature span { font-size: 12px; color: var(--muted); }
+    .visit { padding-top: 0; }
+    .visit-box { padding: 42px; display: flex; align-items: center; justify-content: space-between; gap: 25px; border-radius: 24px; background: linear-gradient(115deg, #27345f, #49346b); }
+    .visit-box p { color: #dfd7e8; line-height: 1.6; margin-bottom: 0; }
+    footer { padding: 26px 0; border-top: 1px solid #ffffff12; color: var(--muted); font-size: 13px; }
+    .footer-row { display: flex; justify-content: space-between; gap: 15px; }
+    @media (max-width: 760px) {
+      .links { display: none; }
+      .hero { min-height: auto; padding: 115px 0 45px; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .hero-grid { gap: 0; }
+      .coffee-art { min-height: 310px; transform: scale(.82); margin-top: -15px; }
+      .cards { grid-template-columns: 1fr; }
+      .section-head, .visit-box { align-items: flex-start; flex-direction: column; }
+      section { padding: 65px 0; }
+      .visit { padding-top: 0; }
+      .visit-box { padding: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="file:///C:/Users/Acer/Documents/Codex/2026-11-27/ghb/outputs/kofeynya.html#home"><span class="brand-mark">☕</span> СИНЯЯ ЛИСА</a>
+      <nav class="links"><a href="file:///C:/Users/Acer/Documents/Codex/2026-11-27/ghb/outputs/kofeynya.html#menu">Меню</a><a href="file:///C:/Users/Acer/Documents/Codex/2026-11-27/ghb/outputs/kofeynya.html#about">О нас</a><a href="file:///C:/Users/Acer/Documents/Codex/2026-11-27/ghb/outputs/kofeynya.html#visit">Где мы</a></nav>
+      <a class="nav-cta" href="file:///C:/Users/Acer/Documents/Codex/2026-11-27/ghb/outputs/kofeynya.html#visit">Заглянуть к нам</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Кофе · уют · свой ритм</div>
+          <h1>Тёплый кофе<br>в <em>синие</em> дни</h1>
+          <p class="lead">Небольшая кофейня для больших пауз. Завариваем любимые зёрна, печём булочки и оставляем место для хороших разговоров.</p>
+          <div class="hero-actions"><a class="button" href="file:///C:/Users/Acer/Documents/Codex/2026-11-27/ghb/outputs/kofeynya.html#menu">Посмотреть меню</a><a class="button secondary" href="file:///C:/Users/Acer/Documents/Codex/2026-11-27/ghb/outputs/kofeynya.html#about">Наша история</a></div>
+        </div>
+        <div class="coffee-art" aria-label="Иллюстрация чашки кофе"><div class="sun"></div><span class="bean one">✦</span><span class="bean two">✦</span><div class="cup"><div class="cup-logo">Лиса</div></div></div>
+      </div>
+    </section>
+    <section class="menu" id="menu">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Любимое в меню</div><h2>Что нальём?</h2></div><p class="section-note">Классика, сезонные вкусы и немного сладкого к каждой чашке.</p></div>
+        <div class="cards">
+          <article class="card"><div class="drink-icon">☕</div><h3>Лисий латте</h3><p>Двойной эспрессо, нежное молоко и капля ванили.</p><div class="price">250 сом</div></article>
+          <article class="card"><div class="drink-icon">🍊</div><h3>Оранжевый бамбл</h3><p>Эспрессо, свежий апельсин и лёд — бодрый цитрусовый микс.</p><div class="price">280 сом</div></article>
+          <article class="card"><div class="drink-icon">🍵</div><h3>Матча-облако</h3><p>Японская матча, мягкое молоко и зелёное настроение.</p><div class="price">270 сом</div></article>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-art" aria-hidden="true">🦊</div>
+        <div class="about-copy"><div class="eyebrow">Маленькое место, большое сердце</div><h2>Здесь можно<br>просто быть</h2><p>«Синяя Лиса» — тихий уголок в городе, где знают постоянных гостей по любимому напитку. Мы выбираем хорошие зёрна, бережно готовим каждую чашку и верим, что уют складывается из мелочей.</p><div class="features"><div class="feature"><strong>8:00</strong><span>открываемся каждый день</span></div><div class="feature"><strong>100%</strong><span>кофе с заботой</span></div><div class="feature"><strong>♡</strong><span>можно с ноутбуком</span></div></div></div>
+      </div>
+    </section>
+    <section class="visit" id="visit">
+      <div class="wrap visit-box"><div><div class="eyebrow">Мы рядом</div><h2>Забегай на чашку</h2><p>Бишкек, ул. Тихая, 12<br>Каждый день · 08:00–21:00</p></div><a class="button" href="https://maps.google.com/?q=Bishkek" target="_blank" rel="noreferrer">Найти на карте ↗</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><span>© 2025 «Синяя Лиса»</span><span>Сварено с теплом в Бишкеке ☕</span></div></footer>
+
+
+</body></html>
